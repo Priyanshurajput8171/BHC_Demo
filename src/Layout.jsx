@@ -30,8 +30,8 @@ const Header = () => {
     <header className="sticky top-2 md:top-3 z-50 px-3 md:px-6">
       {/* Original width (max-w-6xl) */}
       <div
-        className={` max-w-6xl mx-auto ${
-          open ? "rounded-3xl overflow-hidden bg-white" : "rounded-full"
+        className={`glass max-w-6xl mx-auto ${
+          open ? "rounded-3xl overflow-hidden bg-white/90" : "rounded-full"
         }`}
       >
         <div className="h-[4.25rem] px-3 md:px-4 flex items-center gap-3 xl:gap-4">
