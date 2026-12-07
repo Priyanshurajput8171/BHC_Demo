@@ -34,7 +34,7 @@ const Header = () => {
           open ? "rounded-3xl overflow-hidden bg-white/90" : "rounded-full"
         }`}
       >
-        <div className="h-[4.25rem] px-3 md:px-4 flex items-center gap-3 xl:gap-4">
+        <div className="h-[4.25rem] bg-white px-3 md:px-4 flex items-center gap-3 xl:gap-4">
           {/* Logo + name + tagline (left) */}
           <Link to="/" aria-label="Bhavi Craft home" className="flex items-center gap-2.5 shrink-0">
             <Logo className="h-11 w-11 shadow-md" />
